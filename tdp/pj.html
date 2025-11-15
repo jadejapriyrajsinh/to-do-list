@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Task Manager</title>
+        <link rel="stylesheet" href="p.css">
+    </head>
+    <body>
+        <nav class="navbar">
+            <a href="#" id="about-link">About Us</a>
+            <a href="#" id="copyright-link">Copyright</a>
+            <a href="#" id="contact-link">Contact Us</a>
+            <a href="#" id="register-link">Register</a>
+        </nav>
+        <div class="container">
+            <h1>Task Manager</h1>
+            <p class="motivational-line">Turn your dreams into reality, one task at a time! 💪</p>
+            <div class="day-selector">
+                <label for="day-select">Select Day:</label>
+                <select id="day-select">
+                    <option value="monday">Monday</option>
+                    <option value="tuesday">Tuesday</option>
+                    <option value="wednesday">Wednesday</option>
+                    <option value="thursday">Thursday</option>
+                    <option value="friday">Friday</option>
+                    <option value="saturday">Saturday</option>
+                    <option value="sunday">Sunday</option>
+                </select>
+            </div>
+            <div class="input-section">
+                <input type="text" id="task-input" placeholder="Enter a new task">
+                <input type="date" id="task-date" title="Select deadline date">
+                <input type="time" id="task-time" title="Select deadline time (24h format)">
+                <button id="add-btn">Add Task</button>
+            </div>
+            <ul id="task-list"></ul>
+
+            <!-- Categories Section -->
+            <div class="categories-section">
+                <h2>Quick Start Tasks</h2>
+                <select id="quick-start-select" class="quick-start-dropdown">
+                    <option value="">Select a task...</option>
+                    <optgroup label="Study">
+                        <option value="study-math">Math</option>
+                        <option value="study-science">Science</option>
+                        <option value="study-history">History</option>
+                    </optgroup>
+                    <optgroup label="Chores">
+                        <option value="chores-cleaning">Cleaning</option>
+                        <option value="chores-laundry">Laundry</option>
+                        <option value="chores-cooking">Cooking</option>
+                    </optgroup>
+                    <optgroup label="Workout">
+                        <option value="workout-cardio">Cardio</option>
+                        <option value="workout-strength">Strength</option>
+                        <option value="workout-yoga">Yoga</option>
+                    </optgroup>
+                    <optgroup label="Fun Time">
+                        <option value="funtime-gaming">Gaming</option>
+                        <option value="funtime-movies">Movies</option>
+                        <option value="funtime-music">Music</option>
+                    </optgroup>
+                    <option value="custom">Custom Task</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Modals -->
+        <div id="about-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>About Us</h2>
+                <p>Welcome to our To-Do List application! This app helps you organize your tasks with countdown timers, subtasks, and day-based organization. Stay productive and never miss a deadline.</p>
+            </div>
+        </div>
+
+        <div id="copyright-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Copyright</h2>
+                <p>&copy; 2025 To-Do List App. All rights reserved. This application is for personal use only.</p>
+            </div>
+        </div>
+
+        <div id="contact-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Contact Us</h2>
+                <p>Email: support@todolistapp.com</p>
+                <p>Phone: +1 (123) 456-7890</p>
+                <p>Address: 123 Productivity Street, Task City, TC 12345</p>
+            </div>
+        </div>
+
+        <div id="register-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-btn">&times;</span>
+                <h2>Register</h2>
+                <form id="register-form">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <input type="password" placeholder="Password" required>
+                    <button type="submit">Register</button>
+                </form>
+            </div>
+        </div>
+
+        <script src="p.js"></script>
+    </body>
+</html>
